@@ -1,0 +1,8 @@
+{
+"name":"SiinchCam",
+"short_name":"SiinchCam",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#fff6f8",
+"theme_color":"#ff6b9d"
+}
